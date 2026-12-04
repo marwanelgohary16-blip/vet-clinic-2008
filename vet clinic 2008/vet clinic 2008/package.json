@@ -1,0 +1,11 @@
+{
+  "name": "vet-clinic-2008",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "node scripts/start-local.mjs",
+    "preview": "node scripts/export-preview.mjs"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "vet-clinic-2008",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-04",
+  "vars": {
+    "ADMIN_AUTH_MODE": "password"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET"
+    }
+  ]
+}
